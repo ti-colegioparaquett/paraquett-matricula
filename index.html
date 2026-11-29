@@ -72,11 +72,12 @@ section.bloco{padding:68px 0}
 .logo svg,.logo .logo-img{width:42px;height:42px;flex:none}
 .selo{display:inline-flex;align-items:center;gap:8px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.08em;padding:7px 12px;border-radius:999px;margin-top:24px}
 .hero h1{font-size:clamp(34px,10vw,70px);font-weight:900;text-transform:uppercase;margin-top:22px;line-height:.95}
-.precos{display:flex;gap:10px;margin-top:16px}
-.precos .etq{display:grid;gap:2px;padding:9px 16px 8px;border-radius:14px;background:rgba(0,0,0,.24);border:1.5px solid rgba(255,201,40,.55);min-width:0}
-.precos .apd{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#fff;opacity:.9;white-space:nowrap}
-.precos .val{font-family:var(--fd);font-weight:800;font-size:34px;line-height:1;color:var(--yellow);white-space:nowrap}
-.precos .rs{font-size:.5em;margin-right:4px;vertical-align:.12em}
+.precos{display:flex;align-items:center;gap:18px;margin-top:14px}
+.precos .etq{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.precos .etq+.etq{padding-left:18px;border-left:2px solid rgba(255,255,255,.28)}
+.precos .apd{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#fff;opacity:.92}
+.precos .val{font-family:var(--fd);font-weight:800;font-size:32px;line-height:1;color:var(--yellow)}
+.precos .rs{font-size:.5em;margin-right:3px;vertical-align:.14em}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px;padding:0;list-style:none}
 .chips li{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700}
 .chips svg{width:16px;height:16px;color:var(--yellow)}
@@ -315,10 +316,12 @@ html,body{overflow-x:clip}
   .logo svg,.logo .logo-img{width:34px;height:34px}
   .selo{margin-top:14px;font-size:11px;padding:6px 10px}
   .hero h1{font-size:8.6vw;margin-top:10px}
-  .precos{margin-top:12px;gap:8px}
-  .precos .etq{padding:7px 12px 6px}
-  .precos .apd{font-size:10px}
-  .precos .val{font-size:28px}
+  .precos{margin-top:10px;gap:12px}
+  .precos .etq{gap:5px}
+  .precos .etq+.etq{padding-left:12px}
+  .precos .apd{font-size:10px;letter-spacing:.03em}
+  .precos .val{font-size:24px}
+  .precos .ano{display:none}
   .card-form .sub{font-size:12px}
   .faixa{font-size:12px;padding-inline:10px;white-space:nowrap}
   .barra .btn{white-space:nowrap;padding-inline:14px;font-size:12.5px}
@@ -381,7 +384,7 @@ html,body{overflow-x:clip}
         <span>Colégio<br>Paraquett</span>
       </a>
       <h1 class="rv up" style="--d:1">Matrícula 2027 </h1>
-      <div class="precos rv up" style="--d:1"><div class="etq"><span class="apd">Maternal ao 5º ano</span><span class="val"><span class="rs">R$</span>899</span></div><div class="etq"><span class="apd">6º ao 9º ano</span><span class="val"><span class="rs">R$</span>999</span></div></div>
+      <div class="precos rv up" style="--d:1"><div class="etq"><span class="apd">Maternal ao 5º<span class="ano"> ano</span></span><span class="val"><span class="rs">R$</span>899</span></div><div class="etq"><span class="apd">6º ao 9º<span class="ano"> ano</span></span><span class="val"><span class="rs">R$</span>999</span></div></div>
       <ul class="chips rv up" style="--d:2">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>Até 10x sem juros</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>Livros inclusos</li>
