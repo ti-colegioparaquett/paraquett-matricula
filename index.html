@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Matrícula 2027 a partir de R$ 899 · Colégio Paraquett</title>
+<meta name="description" content="Promoção de matrícula 2027 do Colégio Paraquett, em São Gonçalo: a partir de R$ 899 com livros, em até 10x sem juros. Só até 30/11.">
+<meta name="theme-color" content="#c8102e">
+<meta property="og:title" content="Matrícula 2027 a partir de R$ 899 · Colégio Paraquett">
+<meta property="og:description" content="Livros inclusos, 10x sem juros e mensalidade só em fevereiro. Promoção válida até 30/11.">
+<meta property="og:image" content="https://matricula.colegioparaquett.com/img/m27-aluno-1.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#c8102e; --red-dark:#8f0b20; --red-deep:#5e0614; --yellow:#ffc928; --ink:#1b1c20; --muted:#5d616b;
+  --gray:#efeff1; --line:#e2e3e6; --wa:#1fa855; --wa-dark:#178a45;
+  --fd:"Baloo 2","Montserrat",system-ui,sans-serif;
+  --f:"Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:500 16px/1.6 var(--f);color:var(--ink);background:#fff;padding-bottom:84px;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:20px}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.01em}
+/* Fonte de destaque (títulos, preços e números grandes); o resto segue em Montserrat */
+h2,.tit,.hero h1 .preco,.valor b,.valor small,.indique .pct,.selo-anos b,.contador b,blockquote,.oferta .faixa-idade,.barra .resumo b{font-family:var(--fd);font-weight:800;letter-spacing:0}
+h2,.tit{line-height:.92}
+.kicker{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.tit{font-size:clamp(26px,6.4vw,42px);font-weight:900;text-transform:uppercase}
+.r{color:var(--red)} .y{color:var(--yellow)}
+.intro{color:var(--muted);margin:12px 0 0;max-width:60ch}
+section.bloco{padding:68px 0}
+.centro{text-align:center}.centro .intro{margin-inline:auto}
+
+/* ---------- Movimento: aparecer ao rolar ---------- */
+.js .rv{opacity:0;filter:blur(8px);transition:opacity .8s var(--ease),filter .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--d,0) * 110ms)}
+.js .rv.up{transform:translateY(36px)}
+.js .rv.left{transform:translateX(-40px)}
+.js .rv.right{transform:translateX(40px)}
+.js .rv.zoom{transform:scale(.92)}
+.js .rv.on{opacity:1;filter:none;transform:none}
+/* Ícones que se desenham */
+.js .rv .ic-draw *{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s var(--ease) calc(var(--d,0) * 110ms + .25s)}
+.js .rv.on .ic-draw *{stroke-dashoffset:0}
+
+/* Faixa de urgência */
+.faixa{background:var(--ink);color:#fff;font-size:13px;font-weight:700;text-align:center;padding:9px 16px;letter-spacing:.02em;position:relative;z-index:5}
+.faixa b{color:var(--yellow)}
+.pisca{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3b4e;margin-right:8px;vertical-align:1px;animation:pisca 1.4s ease-in-out infinite}
+@keyframes pisca{50%{opacity:.25}}
+
+/* ---------- HERO com gradiente vivo ---------- */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--red-dark);padding-bottom:96px;isolation:isolate}
+.fluxo{position:absolute;inset:-20%;z-index:-1;pointer-events:none}
+.fluxo i{position:absolute;border-radius:50%;will-change:transform}
+.fluxo i:nth-child(1){width:70vmax;height:70vmax;left:-15%;top:-25%;background:radial-gradient(circle,#e3173a 0%,rgba(227,23,58,0) 65%);animation:flui1 18s ease-in-out infinite alternate}
+.fluxo i:nth-child(2){width:60vmax;height:60vmax;right:-20%;top:10%;background:radial-gradient(circle,#5e0614 0%,rgba(94,6,20,0) 65%);animation:flui2 22s ease-in-out infinite alternate}
+.fluxo i:nth-child(3){width:45vmax;height:45vmax;left:20%;bottom:-25%;background:radial-gradient(circle,rgba(255,201,40,.38) 0%,rgba(255,201,40,0) 65%);animation:flui3 16s ease-in-out infinite alternate}
+.fluxo i:nth-child(4){width:50vmax;height:50vmax;right:10%;top:-30%;background:radial-gradient(circle,#b30f2a 0%,rgba(179,15,42,0) 65%);animation:flui1 26s ease-in-out infinite alternate-reverse}
+@keyframes flui1{to{transform:translate(18%,14%) scale(1.15)}}
+@keyframes flui2{to{transform:translate(-20%,-12%) scale(.9)}}
+@keyframes flui3{to{transform:translate(-16%,-18%) scale(1.2)}}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%23ffffff' fill-opacity='.07' stroke='%23ffffff' stroke-opacity='.07' stroke-linecap='round'%3E%3Ccircle cx='30' cy='30' r='16' fill='none' stroke-width='2'/%3E%3Cellipse cx='25.8' cy='23.6' rx='1.8' ry='4.8' stroke='none'/%3E%3Cellipse cx='34.6' cy='23.6' rx='1.8' ry='4.8' stroke='none'/%3E%3Cpath d='M18.8 31Q30 51 41.2 31M16.6 30.4H21M39 30.4H43.4' fill='none' stroke-width='1.8'/%3E%3Ccircle cx='90' cy='90' r='16' fill='none' stroke-width='2'/%3E%3Cellipse cx='85.8' cy='83.6' rx='1.8' ry='4.8' stroke='none'/%3E%3Cellipse cx='94.6' cy='83.6' rx='1.8' ry='4.8' stroke='none'/%3E%3Cpath d='M78.8 91Q90 111 101.2 91M76.6 90.4H81M99 90.4H103.4' fill='none' stroke-width='1.8'/%3E%3C/g%3E%3C/svg%3E")}
+.hero-grid{display:grid;gap:26px;padding-top:22px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:14px;line-height:1.05;text-transform:uppercase;letter-spacing:.02em;text-decoration:none}
+.logo svg,.logo .logo-img{width:42px;height:42px;flex:none}
+.selo{display:inline-flex;align-items:center;gap:8px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.08em;padding:7px 12px;border-radius:999px;margin-top:24px}
+.hero h1{font-size:clamp(34px,10vw,70px);font-weight:900;text-transform:uppercase;margin-top:22px;line-height:.95}
+.hero h1 .preco{display:flex;align-items:baseline;gap:.12em;color:var(--yellow);margin-top:.08em;line-height:1;white-space:nowrap}
+.hero h1 .preco .apd{color:#fff;font-size:.42em;letter-spacing:.01em;margin-right:.2em}
+.hero h1 .preco .rs{font-size:.44em}
+.hero h1 .preco .num{font-size:.72em;letter-spacing:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px;padding:0;list-style:none}
+.chips li{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700}
+.chips svg{width:16px;height:16px;color:var(--yellow)}
+.contador-rotulo{font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:800;margin:0 0 8px;opacity:.85}
+.contador{display:flex;gap:8px}
+.contador div{background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.14);border-radius:12px;min-width:64px;padding:8px 6px 6px;text-align:center}
+.contador b{display:block;font-size:28px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.contador span{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;opacity:.85}
+.hero-fotos{display:none}
+
+/* Card do formulário */
+.card-form{background:#fff;color:var(--ink);border-radius:22px;padding:18px 18px 16px;box-shadow:0 30px 70px -28px rgba(0,0,0,.65);position:relative;z-index:2}
+.card-form h2{font-size:22px;font-weight:900;text-transform:uppercase;white-space:nowrap}
+.card-form .sub{font-size:13px;color:var(--muted);margin:4px 0 12px}
+form{display:grid;gap:12px}
+label{display:grid;gap:5px;font-size:13px;font-weight:700}
+label .op{font-weight:500;color:var(--muted)}
+input,select{width:100%;min-width:0;font:500 16px var(--f);padding:13px 14px;border:1.5px solid #cfd1d6;border-radius:12px;background:#fff;color:var(--ink);appearance:none;-webkit-appearance:none;transition:border-color .15s,box-shadow .15s}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%231b1c20' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+input:focus,select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(200,16,46,.18)}
+.preco-form{display:none;background:#fff7dc;border:1.5px dashed #e8b100;border-radius:12px;padding:10px 12px;font-size:13px;font-weight:700;line-height:1.4}
+.preco-form.on{display:block;animation:surge .4s var(--ease)}
+.preco-form b{color:var(--red);font-size:16px}
+@keyframes surge{from{opacity:0;transform:translateY(-6px)}}
+.card-form .form{display:grid;gap:10px}
+.card-form .form input:not([type=checkbox]),.card-form .form select{padding:11px 13px}
+.card-form .form .check+.check{margin-top:-2px}
+.card-form .preco-form{margin-bottom:10px}
+.card-form select.marcado{animation:marca 1.6s ease-out}
+@keyframes marca{0%,40%{border-color:var(--red);box-shadow:0 0 0 4px rgba(200,16,46,.25)}}
+.escolha{display:grid;gap:8px}
+.escolha>span{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;opacity:.9}
+.escolha-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.escolha-btns .btn{padding-inline:10px;font-size:13px}
+.card-form .tel{display:flex;gap:8px}
+.card-form .tel .ddi{flex:none;width:auto;padding:11px 30px 11px 10px;background-position:right 10px center;font-size:15px}
+.card-form .tel input{flex:1}
+.link-indicado{justify-self:start;background:none;border:0;padding:0;font:700 12px var(--f);color:var(--red);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.card-form .form label{display:grid;gap:5px;font-size:13px;font-weight:700}
+.card-form .form .op{font-weight:500;color:var(--muted)}
+.card-form .form .check{display:flex!important;gap:10px;align-items:flex-start;font-size:12px;font-weight:500;color:var(--muted);line-height:1.45}
+.card-form .form label[hidden]{display:none!important}
+.irmaos{display:grid;gap:10px}
+.irmaos-lista{display:grid;gap:10px}
+.irmao{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:end}
+.tira-irmao{width:46px;height:46px;border-radius:12px;border:1.5px solid #cfd1d6;background:#fff;color:var(--muted);font:700 22px/1 var(--f);cursor:pointer}
+.tira-irmao:hover{border-color:var(--red);color:var(--red)}
+.add-irmao{justify-self:start;background:none;border:1.5px dashed #cfd1d6;border-radius:999px;padding:9px 14px;font:700 13px var(--f);color:var(--red);cursor:pointer}
+.add-irmao:hover{border-color:var(--red);background:#fff3f5}
+.card-form .form textarea{width:100%;min-width:0;font:500 16px var(--f);padding:12px 14px;border:1.5px solid #cfd1d6;border-radius:12px;resize:vertical}
+.card-form .form textarea:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(200,16,46,.18)}
+.card-form .form .check input{appearance:auto;-webkit-appearance:checkbox;width:18px;height:18px;min-width:18px;padding:0;margin:1px 0 0;border:0;box-shadow:none;accent-color:var(--red)}
+.card-form .form .priv{font-size:10.5px;color:var(--muted);margin:0;line-height:1.45}
+.card-form .form .priv a{color:var(--red)}
+.card-form .form button[type=submit]{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;padding:14px 22px;border:0;border-radius:999px;font:800 15px/1.2 var(--f);text-transform:uppercase;letter-spacing:.03em;cursor:pointer;background:var(--yellow);color:var(--ink);box-shadow:0 10px 24px -12px rgba(232,170,0,.9)}
+.card-form .form button[type=submit]:hover{background:#ffb800}
+.card-form .form button[type=submit]:after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:brilho 3.2s ease-in-out infinite}
+.aviso{font-size:12px;color:var(--muted);margin:0;line-height:1.45}
+.erro{color:var(--red);font-size:13px;font-weight:700;margin:0;display:none}
+
+/* Botões */
+.btn{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:14px 22px;border:0;border-radius:999px;font:800 15px/1.2 var(--f);text-transform:uppercase;letter-spacing:.03em;text-decoration:none;cursor:pointer;transition:transform .15s var(--ease),background .15s,box-shadow .15s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-y{background:var(--yellow);color:var(--ink);box-shadow:0 10px 24px -12px rgba(232,170,0,.9)}
+.btn-y:hover{background:#ffb800}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+/* brilho que passa no botão principal */
+.brilho:after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:brilho 3.2s ease-in-out infinite}
+@keyframes brilho{0%,55%{left:-60%}100%{left:130%}}
+
+/* ---------- Faixa rolando ---------- */
+.ticker{background:var(--yellow);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;position:relative;z-index:3;transform:rotate(-1.5deg);margin:-26px -10px 0;box-shadow:0 10px 30px -14px rgba(0,0,0,.35)}
+.ticker-trilho{display:inline-flex;animation:rola 28s linear infinite}
+.ticker span{display:inline-flex;align-items:center;gap:18px;padding-right:18px;font-weight:900;text-transform:uppercase;font-size:15px;letter-spacing:.02em}
+.ticker span:after{content:"";width:22px;height:22px;flex:none;background:url("img/m27-smiley.png") center/contain no-repeat}
+@keyframes rola{to{transform:translateX(-50%)}}
+
+/* ---------- Oferta (preços) ---------- */
+.ofertas{display:grid;gap:22px;margin-top:34px}
+.oferta{position:relative;background:#fff;border:2px solid var(--line);border-radius:24px;padding:28px 22px 22px;display:grid;gap:14px;transition:transform .25s var(--ease),box-shadow .25s,border-color .25s}
+.oferta:hover{transform:translateY(-6px);box-shadow:0 26px 50px -28px rgba(143,11,32,.5);border-color:var(--red)}
+.oferta.destaque{background:linear-gradient(160deg,var(--red),var(--red-dark));color:#fff;border-color:transparent}
+.oferta .tag{position:absolute;top:-13px;left:22px;background:var(--yellow);color:var(--ink);font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.oferta h3{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;opacity:.85}
+.oferta .faixa-idade{font-size:24px;font-weight:900;text-transform:uppercase;line-height:1.05;margin-top:4px}
+.valor{display:flex;align-items:flex-start;gap:6px;line-height:1;font-weight:900}
+.valor small{font-size:20px;margin-top:8px}
+.valor b{font-size:68px;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.oferta.destaque .valor{color:var(--yellow)}
+.oferta:not(.destaque) .valor{color:var(--red)}
+.parc{font-size:14px;font-weight:700;margin-top:-6px}
+.inclui{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14px;font-weight:600}
+.inclui li{display:flex;gap:10px;align-items:flex-start}
+.inclui svg{width:20px;height:20px;flex:none;margin-top:1px;color:var(--wa)}
+.oferta.destaque .inclui svg{color:var(--yellow)}
+.comparo{font-size:13px;background:var(--gray);border-radius:12px;padding:10px 12px;margin:0}
+.comparo s{color:var(--muted)}
+
+/* ---------- Benefícios ---------- */
+.beneficios{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.ben{background:var(--gray);border-radius:20px;padding:20px 16px;display:grid;gap:10px;align-content:start;transition:transform .25s var(--ease),background .25s}
+.ben:hover{transform:translateY(-6px);background:#fff3f5}
+.ben .ic{width:48px;height:48px;border-radius:14px;background:var(--red);color:#fff;display:grid;place-items:center}
+.ben .ic svg{width:26px;height:26px}
+.ben h3{font-size:15px;font-weight:900;text-transform:uppercase;line-height:1.15}
+.ben p{margin:0;font-size:13px;color:var(--muted);line-height:1.45}
+
+/* ---------- Palavra da diretora ---------- */
+.diretora{background:var(--red-deep);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.dir-grid{display:grid;gap:28px;align-items:center}
+blockquote{margin:0;font-size:clamp(24px,5.6vw,38px);font-weight:800;line-height:1.2;letter-spacing:-.01em}
+blockquote:before{content:"“";display:block;font-size:90px;line-height:.6;color:var(--yellow);font-weight:900;margin-bottom:8px}
+blockquote mark{background:none;color:var(--yellow)}
+blockquote:after{content:"”";color:var(--yellow);margin-left:.05em}
+.autor{margin-top:20px;display:grid;gap:2px}
+.autor b{font-size:17px;font-weight:800}
+.autor span{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;opacity:.8}
+.video{position:relative;border-radius:24px;overflow:hidden;background:#000;aspect-ratio:9/16;max-height:640px;width:100%;max-width:360px;justify-self:center;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.video video{display:block;width:100%;height:100%;object-fit:cover}
+.video .capa{position:absolute;inset:0;border:0;padding:0;margin:0;cursor:pointer;color:#fff;font:inherit;background:#000;display:block;width:100%}
+.video .capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.video .capa:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(60,4,14,.92) 62%,rgba(60,4,14,.97))}
+.video .capa .play{position:absolute;left:50%;top:38%;translate:-50% -50%;width:82px;height:82px;border-radius:50%;background:var(--red);display:grid;place-items:center;z-index:1;animation:pulso 2s ease-out infinite}
+.video .capa .play svg{width:32px;height:32px;margin-left:5px}
+.video .capa .txt{position:absolute;left:18px;right:18px;bottom:20px;z-index:1;text-align:left}
+.video .capa b{display:block;font-size:22px;font-weight:900;text-transform:uppercase;line-height:1.05}
+.video .capa small{display:block;font-size:13px;font-weight:700;margin-top:6px;opacity:.9}
+.video.tocando .capa{display:none}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(200,16,46,.6)}70%{box-shadow:0 0 0 24px rgba(200,16,46,0)}100%{box-shadow:0 0 0 0 rgba(200,16,46,0)}}
+
+/* ---------- Segmentos ---------- */
+.segmentos{display:grid;gap:14px;margin-top:28px}
+.seg{background:linear-gradient(160deg,var(--red),var(--red-dark));color:#fff;border-radius:22px;padding:22px;display:grid;gap:10px;align-content:start;min-height:190px;transition:transform .25s var(--ease),box-shadow .25s}
+.seg:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(94,6,20,.8)}
+.seg .ic{width:46px;height:46px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center}
+.seg .ic svg{width:24px;height:24px}
+.seg h3{font-size:19px;font-weight:900;text-transform:uppercase}
+.seg .idade{display:block;font-size:12px;font-weight:800;color:var(--yellow);letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
+.seg p{margin:0;font-size:14px;opacity:.9}
+
+/* ---------- Banner ---------- */
+.banner{position:relative;color:#fff;min-height:460px;display:flex;align-items:flex-end;overflow:hidden;background:#2a0a10}
+.banner img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;object-position:center 30%;will-change:transform}
+.banner:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,4,12,.05) 20%,rgba(40,4,12,.88) 78%),linear-gradient(90deg,rgba(143,11,32,.55),rgba(143,11,32,0) 70%);z-index:1}
+.banner .wrap{position:relative;z-index:2;padding-block:52px;width:100%}
+.banner h2{font-size:clamp(30px,7vw,54px);font-weight:900;text-transform:uppercase;line-height:1}
+.banner p{max-width:46ch;margin:14px 0 22px;opacity:.95}
+.banner .btn{max-width:340px}
+
+/* ---------- História ---------- */
+.historia{display:grid;gap:30px;align-items:center}
+.lista{list-style:none;padding:0;margin:22px 0 0;border-top:1px solid var(--line)}
+.lista li{display:flex;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.historia .visita{max-width:320px;margin-top:24px}
+.lista li:before{content:"";width:22px;height:22px;border-radius:50%;flex:none;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+.mosaico{display:grid;grid-template-columns:1.2fr 1fr;gap:10px}
+.mosaico img{width:100%;height:100%;object-fit:cover;border-radius:20px;aspect-ratio:3/4}
+.mosaico .alta{grid-row:span 2;aspect-ratio:auto}
+.selo-anos{background:var(--yellow);border-radius:20px;display:grid;place-content:center;text-align:center;padding:14px;font-weight:900;text-transform:uppercase;font-size:12px;letter-spacing:.06em;line-height:1.2}
+.selo-anos b{display:block;font-size:48px;line-height:1;letter-spacing:-.03em}
+
+/* ---------- Indique ---------- */
+.indique{display:grid;gap:14px;align-items:center;background:var(--yellow);border-radius:24px;padding:24px 22px;position:relative;overflow:hidden;margin-top:44px}
+#oferta{padding-bottom:40px}
+.indique .pct{font-size:clamp(72px,18vw,120px);font-weight:900;line-height:.85;letter-spacing:-.05em;color:var(--red)}
+.indique .pct small{font-size:.45em}
+.indique h2{font-size:clamp(20px,5vw,28px);font-weight:900;text-transform:uppercase}
+.indique p{margin:8px 0 0;font-weight:600}
+.indique .btn{max-width:320px;margin-top:16px}
+
+/* ---------- Chamada final ---------- */
+.chamada{background:var(--ink);color:#fff;text-align:center;position:relative;overflow:hidden;isolation:isolate}
+.chamada .fluxo{opacity:.5}
+.chamada .tit{color:#fff}
+.chamada .intro{color:#d3d5da;margin-inline:auto}
+.chamada .btn{max-width:420px;margin:26px auto 0}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;gap:28px}
+.faq{display:grid;gap:10px}
+.faq details{border:1.5px solid var(--line);border-radius:16px;background:#fff;transition:border-color .2s}
+.faq details[open]{border-color:var(--red)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 48px 16px 18px;font-weight:800;font-size:14px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";position:absolute;right:20px;top:50%;width:9px;height:9px;border-right:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:translateY(-70%) rotate(45deg);transition:transform .25s var(--ease)}
+.faq details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{margin:0;padding:0 18px 16px;color:var(--muted);font-size:14px}
+.faq-foto{position:relative;border-radius:22px;overflow:hidden;min-height:300px;display:none}
+.faq-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.faq-foto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(110,7,24,.85))}
+.faq-foto span{position:absolute;left:18px;bottom:18px;right:18px;color:#fff;font-weight:900;text-transform:uppercase;font-size:22px;line-height:1.05;z-index:1}
+
+/* ---------- Rodapé ---------- */
+.rodape{background:linear-gradient(160deg,var(--red),var(--red-deep));color:#fff;padding:56px 0 30px;text-align:center}
+.rodape .logo{justify-content:center;font-size:16px}
+.rodape p{opacity:.9;font-size:14px;max-width:56ch;margin:14px auto 0}
+.mapa{margin:28px auto 0;max-width:900px;background:#fff;border-radius:22px;padding:8px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.mapa iframe{display:block;width:100%;height:260px;border:0;border-radius:16px}
+.contatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:18px;margin:30px auto 0;max-width:900px;font-size:13px}
+.contatos b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);margin-bottom:4px}
+.contatos a{text-decoration:none}
+.contatos a:hover{text-decoration:underline}
+.redes{display:flex;justify-content:center;gap:10px;margin:2px 0 6px}
+.redes a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;transition:background .15s}
+.redes a:hover{background:var(--yellow);color:var(--ink)}
+.redes svg{width:18px;height:18px}
+.copy{font-size:12px;opacity:.7;margin-top:30px}
+
+/* Barra fixa (celular) */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 -6px 24px -12px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .3s var(--ease)}
+.barra.on{transform:none}
+.barra .linha{display:flex;gap:12px;align-items:center;max-width:560px;margin:0 auto}
+.barra .resumo{flex:none;font-size:11px;font-weight:700;line-height:1.2;color:var(--muted)}
+.barra .resumo b{display:block;color:var(--red);font-size:19px;font-weight:900}
+.barra .btn{min-height:50px;font-size:13px}
+
+.encerrada .so-ativa{display:none!important}
+.so-encerrada{display:none!important}
+.encerrada .so-encerrada{display:block!important}
+.encerrada span.so-encerrada{display:inline!important}
+
+/* Seções com fundo vazado: "clip" corta sem virar área rolável (o foco num campo não arrasta a seção para o lado) */
+html,body{overflow-x:clip}
+.hero,.diretora,.chamada,.banner{overflow:clip}
+
+/* Celular: topo enxuto para o formulário aparecer logo */
+@media(max-width:639px){
+  .hero{padding-bottom:84px}
+  .hero-grid{gap:18px;padding-top:16px}
+  .logo svg,.logo .logo-img{width:34px;height:34px}
+  .selo{margin-top:14px;font-size:11px;padding:6px 10px}
+  .hero h1{font-size:8.6vw;margin-top:10px}
+  .card-form .sub{font-size:12px;white-space:nowrap}
+  .faixa{font-size:12px;padding-inline:10px;white-space:nowrap}
+  .barra .btn{white-space:nowrap;padding-inline:14px;font-size:12.5px}
+  .chips{margin:12px 0 14px;gap:6px}
+  .chips li{font-size:12px;padding:5px 10px}
+  .contador div{min-width:54px;padding:6px 4px 5px}
+  .contador b{font-size:22px}
+  .contador-rotulo{margin-bottom:6px}
+}
+
+@media(min-width:640px){
+  .ofertas{grid-template-columns:1fr 1fr}
+  .beneficios{grid-template-columns:repeat(4,1fr)}
+  .segmentos{grid-template-columns:repeat(3,1fr)}
+  .indique{grid-template-columns:auto 1fr;padding:26px 36px;gap:32px}
+  .indique .btn{margin-top:0}
+}
+@media(min-width:960px){
+  body{padding-bottom:0}
+  .hero{padding-bottom:120px}
+  .hero-grid{grid-template-columns:1fr 410px;gap:48px;align-items:center;padding-top:34px}
+  .hero-fotos{display:flex;gap:12px;margin-top:28px}
+  .hero-fotos img{width:116px;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:3px solid rgba(255,255,255,.9);box-shadow:0 14px 30px -14px rgba(0,0,0,.6);animation:flutua 6s ease-in-out infinite}
+  .hero-fotos img:nth-child(2){animation-delay:-2s;margin-top:-14px}
+  .hero-fotos img:nth-child(3){animation-delay:-4s}
+  .banner{min-height:560px;align-items:center;background:linear-gradient(160deg,var(--red-dark),var(--red-deep))}
+  .banner img{left:auto;right:0;width:46%}
+  .banner:before{background:linear-gradient(90deg,var(--red-deep) 50%,rgba(94,6,20,.6) 58%,rgba(94,6,20,0) 72%)}
+  .banner .wrap p{max-width:40ch}
+  .dir-grid{grid-template-columns:1.3fr .7fr;gap:56px}
+  .historia{grid-template-columns:1fr 1fr;gap:56px}
+  .faq-grid{grid-template-columns:.8fr 1.2fr;align-items:stretch}
+  .faq-foto{display:block}
+  .mapa iframe{height:320px}
+  .barra{display:none}
+  .ticker span{font-size:17px}
+}
+@keyframes flutua{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;filter:none;transform:none}
+  .js .rv .ic-draw *{stroke-dashoffset:0}
+}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<div class="faixa so-ativa"><span class="pisca" aria-hidden="true"></span>Promoção de matrícula só até <b>segunda, 30/11</b></div>
+<div class="faixa so-encerrada">A promoção de matrícula terminou. Fale com a gente para saber as condições atuais.</div>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="fluxo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap hero-grid">
+    <div class="hero-txt">
+      <a class="logo" href="https://www.instagram.com/colegioparaquett/" target="_blank" rel="noopener">
+        <img class="logo-img" src="img/m27-smiley.png" alt="" width="42" height="42">
+        <span>Colégio<br>Paraquett</span>
+      </a>
+      <h1 class="rv up" style="--d:1">Matrícula 2027 <span class="preco"><span class="apd">a partir de</span><span class="rs">R$</span><span class="num">899</span></span></h1>
+      <ul class="chips rv up" style="--d:2">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>Até 10x sem juros</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>Livros inclusos</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>1ª mensalidade só em fevereiro</li>
+      </ul>
+      <div class="so-ativa rv up" style="--d:3">
+        <p class="contador-rotulo">A promoção acaba em</p>
+        <div class="contador">
+          <div><b data-d>--</b><span>dias</span></div>
+          <div><b data-h>--</b><span>horas</span></div>
+          <div><b data-m>--</b><span>min</span></div>
+          <div><b data-s>--</b><span>seg</span></div>
+        </div>
+      </div>
+      <div class="hero-fotos" aria-hidden="true">
+        <img src="img/m27-aluno-2.jpg" alt="" width="675" height="900">
+        <img src="img/m27-aluno-1.jpg" alt="" width="675" height="900">
+        <img src="img/m27-aluno-3.jpg" alt="" width="675" height="900">
+      </div>
+    </div>
+
+    <div class="card-form rv right" style="--d:2" id="garantir" tabindex="-1">
+      <h2>Garanta sua <span class="r">vaga</span></h2>
+      <p class="sub">Leva 30 segundos. Abrimos o WhatsApp da secretaria.</p>
+      <div class="preco-form so-ativa" id="precoForm" aria-live="polite"></div>
+      <form class="form" method="get" action="#" id="formSite">
+<label><span>Nome do responsável</span><input name="nome" autocomplete="name" maxlength="120" required></label>
+<label><span>WhatsApp</span><input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span>Segmento de interesse</span><select name="segmento" required><option value="">Selecione</option><option value="INFANTIL">Educação Infantil</option><option value="FUNDAMENTAL_1">Fundamental I</option><option value="FUNDAMENTAL_2">Fundamental II</option></select></label>
+<label><span>Mensagem <span class="op">(opcional)</span></span><textarea name="mensagem" rows="3" maxlength="1500"></textarea></label>
+<label><span>Quem indicou <span class="op">(opcional)</span></span><input name="indicadoPor" maxlength="120"></label>
+<label class="check"><input type="checkbox" name="aceiteContato" value="1" required><span>Autorizo o contato pelo WhatsApp informado para responder a esta solicitação.</span></label>
+<label class="check"><input type="checkbox" name="aceiteMarketing" value="1"><span>Aceito receber novidades, eventos e campanhas do Colégio Paraquett (você pode sair quando quiser).</span></label>
+<p class="priv">Usaremos seus dados apenas para responder a esta solicitação sobre matrícula no Colégio Paraquett. Você pode pedir a exclusão a qualquer momento. <a href="privacidade.html">Política de privacidade</a>.</p>
+<button type="submit">Garantir minha vaga</button>
+</form>
+    </div>
+  </div>
+</header>
+
+<!-- ================= FAIXA ROLANDO ================= -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-trilho">
+    <span>Matrícula a partir de R$ 899</span><span>Até 10x sem juros</span><span>Livros inclusos</span><span>Mensalidade só em fevereiro</span><span>Indique e ganhe 5%</span><span>Só até 30/11</span>
+    <span>Matrícula a partir de R$ 899</span><span>Até 10x sem juros</span><span>Livros inclusos</span><span>Mensalidade só em fevereiro</span><span>Indique e ganhe 5%</span><span>Só até 30/11</span>
+  </div>
+</div>
+
+<main>
+  <!-- ================= OFERTA ================= -->
+  <section class="bloco" id="oferta">
+    <div class="wrap">
+      <div class="centro">
+        <span class="kicker rv up">A promoção</span>
+        <h2 class="tit rv up" style="--d:1">Preço justo, <span class="r">que cabe no orçamento</span></h2>
+        <p class="intro rv up" style="--d:2">Matrícula 2027 com livros incluídos em até 10 vezes sem juros.<span style="display:block">Condição válida até segunda-feira, 30 de novembro.</span></p>
+      </div>
+      <div class="ofertas">
+        <div class="oferta destaque rv up" style="--d:1">
+          <span class="tag">Maternal ao 5º ano</span>
+          <div><h3>Matrícula + livros + material</h3><div class="faixa-idade">Educação Infantil e Fundamental I</div></div>
+          <div class="valor"><small>R$</small><b>899</b></div>
+          <div class="parc">em até 10x sem juros</div>
+          <ul class="inclui">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Matrícula 2027</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Livros inclusos</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Todo o material escolar</li>
+          </ul>
+          <div class="escolha"><span>Quero essa condição para:</span><div class="escolha-btns"><a class="btn btn-y" href="#garantir" data-cta="oferta-infantil" data-faixa="a" data-seg="INFANTIL">Educação Infantil</a><a class="btn btn-y" href="#garantir" data-cta="oferta-f1" data-faixa="a" data-seg="FUNDAMENTAL_1">Fundamental I</a></div></div>
+        </div>
+        <div class="oferta rv up" style="--d:2">
+          <span class="tag">6º ao 9º ano</span>
+          <div><h3>Matrícula + kit de livros</h3><div class="faixa-idade">Fundamental II</div></div>
+          <div class="valor"><small>R$</small><b>999</b></div>
+          <div class="parc">em até 10x sem juros</div>
+          <ul class="inclui">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Matrícula 2027</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Kit de livros incluso</li>
+          </ul>
+          <p class="comparo">Em outros lugares, só o kit de livros custa <s>R$ 1.100 a R$ 1.200</s>.</p>
+          <a class="btn btn-red" href="#garantir" data-cta="oferta-b" data-faixa="b" data-seg="FUNDAMENTAL_2">Quero essa condição</a>
+        </div>
+      </div>
+
+      <div class="beneficios">
+        <div class="ben rv up" style="--d:1"><div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect pathLength="1" x="3" y="5" width="18" height="16" rx="2"/><path pathLength="1" d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Mensalidade só em fevereiro</h3><p>Não cobramos mensalidade em janeiro.</p></div>
+        <div class="ben rv up" style="--d:2"><div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect pathLength="1" x="2.5" y="5.5" width="19" height="13" rx="2"/><path pathLength="1" d="M2.5 10h19M6.5 15h4"/></svg></div><h3>Até 10x sem juros</h3><p>A matrícula promocional parcelada sem juros.</p></div>
+        <div class="ben rv up" style="--d:3"><div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg></div><h3>Livros inclusos</h3><p>Sem gastar à parte com o kit de livros.</p></div>
+        <div class="ben rv up" style="--d:4"><div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="m15 5 4 4L8 20H4v-4z"/><path pathLength="1" d="m13 7 4 4"/></svg></div><h3>Material escolar incluso</h3><p>Do Maternal ao 5º ano, todo o material já vem na matrícula.</p></div>
+      </div>
+
+      <div class="indique rv up">
+        <div class="pct"><span data-conta="5">5</span><small>%</small></div>
+        <div>
+          <span class="kicker" style="color:var(--ink)">Novidade · Indique e ganhe</span>
+          <h2>Indicou um amigo? Você ganha 5% na mensalidade</h2>
+          <p>Indique um amigo para se matricular no Colégio Paraquett e ganhe 5% de desconto na mensalidade. Vale para alunos novos e para quem ainda não renovou a matrícula, até 30/11.</p>
+          <a class="btn btn-red" href="#garantir" data-cta="indique" data-foco="indicadoPor">Fui indicado por um amigo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PALAVRA DA DIRETORA ================= -->
+  <section class="bloco diretora">
+    <div class="fluxo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="wrap dir-grid">
+      <div class="rv left">
+        <blockquote>Acreditamos que educação de qualidade precisa ter um <mark>preço justo</mark>, que caiba no orçamento de cada família.</blockquote>
+        <div class="autor"><b>Rosane Paraquett</b><span>Diretora e fundadora</span></div>
+      </div>
+      <div class="video rv zoom" style="--d:2" id="video">
+        <video src="video/m27-recado-diretora.mp4" preload="none" playsinline controls width="540" height="960" aria-label="Recado da diretora sobre a promoção de matrícula 2027"></video>
+        <button class="capa" type="button" aria-label="Assistir ao recado da diretora">
+          <img src="img/m27-diretora-capa.jpg" alt="" width="540" height="960" loading="lazy" decoding="async">
+          <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+          <span class="txt"><b>Assista ao recado<br>da diretora</b><small>2 min · com legenda</small></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SEGMENTOS ================= -->
+  <section class="bloco">
+    <div class="wrap">
+      <span class="kicker rv up">Segmentos</span>
+      <h2 class="tit rv up" style="--d:1">Do Maternal ao 9º ano: <span class="r">cada fase no seu tempo</span></h2>
+      <p class="intro rv up" style="--d:2;max-width:none">Seu filho pode crescer em um só lugar, com a mesma equipe acompanhando cada etapa.</p>
+      <div class="segmentos">
+        <div class="seg rv up" style="--d:1">
+          <div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="9"/><path pathLength="1" d="M8.5 14.5c1.8 2 5.2 2 7 0"/><path pathLength="1" d="M9 10h.01M15 10h.01"/></svg></div>
+          <div><h3>Educação Infantil</h3><span class="idade">3 a 6 anos</span></div>
+          <p>Brincar, conviver e descobrir o mundo com carinho e segurança.</p>
+        </div>
+        <div class="seg rv up" style="--d:2">
+          <div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg></div>
+          <div><h3>Fundamental I</h3><span class="idade">1º ao 5º ano</span></div>
+          <p>Leitura, escrita e matemática com base sólida e acompanhamento de perto.</p>
+        </div>
+        <div class="seg rv up" style="--d:3">
+          <div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M2 9.5 12 5l10 4.5-10 4.5z"/><path pathLength="1" d="M6 11.3V16c1.7 1.6 3.7 2.3 6 2.3s4.3-.7 6-2.3v-4.7"/></svg></div>
+          <div><h3>Fundamental II</h3><span class="idade">6º ao 9º ano</span></div>
+          <p>Feiras de ciências, literária e de matemática, testes semanais, simulados com questões da FAETEC, Pedro II e SESI, e futsal à tarde.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HISTÓRIA ================= -->
+  <section class="bloco">
+    <div class="wrap historia">
+      <div>
+        <span class="kicker rv up">Por que escolher o Paraquett</span>
+        <h2 class="tit rv up" style="--d:1">30 anos formando <span class="r">gerações com valores</span></h2>
+        <p class="intro rv up" style="--d:2">O colégio começou em 1996 na antiga casa de João e Carmen Paraquett, na Travessa Peixoto, e segue no mesmo endereço até hoje. Muitos dos nossos professores estão com a gente há anos e conhecem cada aluno pelo nome.</p>
+        <ul class="lista">
+          <li class="rv left" style="--d:1">Excelência</li>
+          <li class="rv left" style="--d:2">Integridade</li>
+          <li class="rv left" style="--d:3">Inclusão</li>
+          <li class="rv left" style="--d:4">Criatividade</li>
+        </ul>
+        <a class="btn btn-y rv up visita" style="--d:5" href="https://wa.me/5521995702684?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20da%20campanha%20de%20matr%C3%ADcula%202027%20e%20gostaria%20de%20agendar%20uma%20visita%20ao%20Col%C3%A9gio%20Paraquett." target="_blank" rel="noopener" data-cta="visita"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>Agendar uma visita</a>
+      </div>
+      <div class="mosaico">
+        <img class="alta rv zoom" src="img/m27-danca-familia.jpg" alt="Aluna dançando na entrada do colégio, com o pai logo atrás" width="900" height="1350" loading="lazy" decoding="async">
+        <img class="rv zoom" style="--d:1" src="img/m27-quadra.jpg" alt="Alunos na Quadra Poliesportiva João Paraquett" width="1080" height="1240" loading="lazy" decoding="async">
+        <div class="selo-anos rv zoom" style="--d:2"><b data-conta="30">30</b>anos em<br>São Gonçalo</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CHAMADA ================= -->
+  <section class="bloco chamada">
+    <div class="fluxo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="wrap">
+      <h2 class="tit rv up"><span class="so-ativa">Últimos dias <span class="y">com preço promocional</span></span><span class="so-encerrada">Matrículas <span class="y">abertas</span></span></h2>
+      <p class="intro rv up so-ativa" style="--d:1">Quem não participou da primeira campanha, que foi um sucesso, tem uma nova chance agora. A promoção vale só até segunda-feira, 30/11.</p>
+      <a class="btn btn-wa brilho rv up" style="--d:2" href="#garantir" data-cta="chamada">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+        Garantir minha vaga
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="bloco">
+    <div class="wrap faq-grid">
+      <div>
+        <span class="kicker rv up">Perguntas frequentes</span>
+        <h2 class="tit rv up" style="--d:1">Antes de <span class="r">você perguntar</span></h2>
+        <p class="intro rv up" style="--d:2">As dúvidas que a secretaria mais ouve sobre a promoção.</p>
+        <div class="faq-foto rv zoom" style="margin-top:24px;--d:2"><img src="img/m27-aqui-seu-lugar.jpg" alt="" width="1080" height="1250" loading="lazy" decoding="async"><span>Aqui é o<br>seu lugar</span></div>
+      </div>
+      <div class="faq">
+        <details class="rv up" open><summary>Quanto custa a matrícula na promoção?</summary><p>Do Maternal ao 5º ano, R$ 899, com livros e todo o material escolar. Do 6º ao 9º ano, R$ 999, com o kit de livros. Nos dois casos, em até 10x sem juros.</p></details>
+        <details class="rv up" style="--d:1"><summary>Até quando vale a promoção?</summary><p>Até segunda-feira, 30 de novembro. Faça a pré-inscrição e a secretaria confirma tudo pelo WhatsApp.</p></details>
+        <details class="rv up" style="--d:2"><summary>Quando começa a mensalidade?</summary><p>A primeira mensalidade é só em fevereiro. Não cobramos mensalidade em janeiro. Os valores das mensalidades de cada série a secretaria envia pelo WhatsApp.</p></details>
+        <details class="rv up" style="--d:3"><summary>Como funciona o Indique e Ganhe?</summary><p>Se você indicar um amigo e ele se matricular, você ganha 5% de desconto na mensalidade. Vale para alunos novos e para quem ainda não renovou a matrícula, até 30/11. A secretaria explica os detalhes.</p></details>
+        <details class="rv up" style="--d:4"><summary>Quais segmentos o colégio oferece?</summary><p>Educação Infantil (3 a 6 anos), Ensino Fundamental I (1º ao 5º ano) e Ensino Fundamental II (6º ao 9º ano). O colégio não oferece Ensino Médio.</p></details>
+        <details class="rv up" style="--d:5"><summary>Posso conhecer a escola antes de decidir?</summary><p>Pode e deve! Agende a visita pelo WhatsApp (21) 99570-2684 ou passe na secretaria, de segunda a sexta, das 7h30 às 17h30, na Travessa Peixoto, 235.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= RODAPÉ ================= -->
+<footer class="rodape">
+  <div class="wrap">
+    <div class="logo">
+      <img class="logo-img" src="img/m27-smiley.png" alt="" width="42" height="42">
+      <span>Colégio Paraquett</span>
+    </div>
+    <p>Desde 1996 educando e inspirando crianças e adolescentes em São Gonçalo, do Maternal ao 9º ano. Educação para transformar vidas.</p>
+    <div class="mapa">
+      <iframe title="Mapa: Colégio Paraquett, Travessa Peixoto, 235, São Gonçalo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Travessa%20Peixoto%2C%20235%2C%20S%C3%A3o%20Gon%C3%A7alo%2C%20RJ%2C%2024410-076&output=embed"></iframe>
+    </div>
+    <div class="contatos">
+      <div><b>Onde estamos</b>Travessa Peixoto, 235<br>São Gonçalo, RJ</div>
+      <div><b>WhatsApp · Secretaria</b><a href="#garantir" data-cta="rodape">(21) 99570-2684</a></div>
+      <div><b>Horário</b>Segunda a sexta<br>7h30 às 17h30</div>
+      <div><b>Redes sociais</b><span class="redes"><a href="https://www.instagram.com/colegioparaquett/" target="_blank" rel="noopener" aria-label="Instagram @colegioparaquett"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@colegioparaquett" target="_blank" rel="noopener" aria-label="TikTok @colegioparaquett"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.6 1.5V6.7a4.7 4.7 0 0 1-4.6-4.7Z"/></svg></a><a href="https://www.facebook.com/colegioparaquett" target="_blank" rel="noopener" aria-label="Facebook @colegioparaquett"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.4V14h2.8v8h3.3Z"/></svg></a></span>@colegioparaquett</div>
+    </div>
+    <p class="copy">© 2026 Colégio Paraquett</p>
+  </div>
+</footer>
+
+<div class="barra" id="barra">
+  <div class="linha">
+    <div class="resumo so-ativa">A partir de<b>R$ 899</b></div>
+    <a class="btn btn-wa" href="#garantir" data-cta="barra">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+      <span class="so-ativa">Garantir minha vaga</span><span class="so-encerrada">Falar no WhatsApp</span>
+    </a>
+  </div>
+</div>
+
+<script>
+/* ===================== AJUSTES DA CAMPANHA ===================== */
+var CONFIG = {
+  fim: "2026-11-30T23:59:59-03:00",          // fim da promoção (horário de Brasília)
+  faixas: {                                  // texto que aparece no formulário ao escolher a série
+    a: "Maternal ao 5º ano: matrícula por <b>R$ 899</b> com livros e material, em até 10x sem juros.",
+    b: "6º ao 9º ano: matrícula por <b>R$ 999</b> com kit de livros, em até 10x sem juros."
+  },
+  pixelMeta: ""                              // ID do Pixel da Meta (opcional, para anúncios)
+};
+/* =============================================================== */
+
+(function(){
+  var root = document.documentElement;
+  var reduz = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var fim = new Date(CONFIG.fim).getTime();
+
+
+  // ---------- Contador ----------
+  var el = { d: document.querySelector("[data-d]"), h: document.querySelector("[data-h]"), m: document.querySelector("[data-m]"), s: document.querySelector("[data-s]") };
+  function dois(n){ return n < 10 ? "0" + n : "" + n; }
+  function tique(){
+    var r = fim - Date.now();
+    if (r <= 0) { root.classList.add("encerrada"); return false; }
+    var s = Math.floor(r / 1000);
+    el.d.textContent = Math.floor(s / 86400);
+    el.h.textContent = dois(Math.floor(s % 86400 / 3600));
+    el.m.textContent = dois(Math.floor(s % 3600 / 60));
+    el.s.textContent = dois(s % 60);
+    return true;
+  }
+  if (tique()) var t = setInterval(function(){ if (!tique()) clearInterval(t); }, 1000);
+
+  // ---------- Números que contam (terminam sempre no valor exato) ----------
+  function contar(n){
+    var alvo = +n.dataset.conta; if (reduz || !alvo || n.dataset.contou) return;
+    n.dataset.contou = "1";
+    var ini = null, dur = 1100;
+    function passo(ts){ if (!ini) ini = ts; var p = Math.min(1, (ts - ini) / dur); n.textContent = p < 1 ? Math.round(alvo * (1 - Math.pow(1 - p, 3))) : alvo; if (p < 1) requestAnimationFrame(passo); }
+    requestAnimationFrame(passo);
+  }
+
+  // ---------- Aparecer ao rolar (uma vez por elemento) ----------
+  var rvs = document.querySelectorAll(".rv");
+  function ativar(e){ e.classList.add("on"); e.querySelectorAll("[data-conta]").forEach(contar); }
+  if (!("IntersectionObserver" in window) || reduz) rvs.forEach(function(e){ e.classList.add("on"); });
+  else {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting) { ativar(en.target); io.unobserve(en.target); } }); }, { rootMargin: "0px 0px -8% 0px", threshold: .12 });
+    rvs.forEach(function(e){ io.observe(e); });
+  }
+  // Rede de segurança: o que está na tela nunca fica invisível
+  setTimeout(function(){ rvs.forEach(function(e){ var r = e.getBoundingClientRect(); if (r.top < innerHeight && r.bottom > 0) ativar(e); }); }, 2500);
+
+  // ---------- Parallax leve no banner ----------
+  var px = document.querySelector("[data-parallax]");
+  if (px && !reduz) {
+    var tick = false;
+    addEventListener("scroll", function(){
+      if (tick) return; tick = true;
+      requestAnimationFrame(function(){
+        var b = px.parentElement.getBoundingClientRect();
+        if (b.bottom > 0 && b.top < innerHeight) px.style.transform = "translateY(" + (((b.top + b.height / 2) - innerHeight / 2) / innerHeight * -40).toFixed(1) + "px)";
+        tick = false;
+      });
+    }, { passive: true });
+  }
+
+  // ---------- Vídeo da diretora: só carrega quando a pessoa toca ----------
+  var caixaVideo = document.getElementById("video");
+  if (caixaVideo) {
+    var vid = caixaVideo.querySelector("video");
+    caixaVideo.querySelector(".capa").addEventListener("click", function(){
+      caixaVideo.classList.add("tocando");
+      var p = vid.play(); if (p && p.catch) p.catch(function(){});
+      rastrear("ViewContent", { cta: "video" });
+    });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function(e){ if (!e[0].isIntersecting && !vid.paused) vid.pause(); }, { threshold: 0 }).observe(caixaVideo);
+  }
+
+  // ---------- Barra fixa (celular): aparece quando o formulário sai da tela ----------
+  var barra = document.getElementById("barra");
+  var formCard = document.getElementById("garantir");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function(e){ barra.classList.toggle("on", e[0].intersectionRatio < 0.35); }, { threshold: [0, 0.35] }).observe(formCard);
+  }
+
+  // ---------- Formulário (vem do Capta) ----------
+  var f = formCard.querySelector("form");
+  var precoForm = document.getElementById("precoForm");
+  var seg = f && f.querySelector('select[name="segmento"]');
+  if (seg) {
+    // O colégio vai até o 9º ano: tira Ensino Médio e "Outro" da lista.
+    [].slice.call(seg.options).forEach(function(o){ if (o.value === "MEDIO" || o.value === "OUTRO") o.remove(); });
+    seg.addEventListener("change", atualizarPreco);
+  }
+  // ---------- WhatsApp: código do país + máscara e validação ----------
+  var zap = f && f.querySelector('input[name="whatsapp"]');
+  if (zap) {
+    var PAISES = [["BR","🇧🇷",55],["PT","🇵🇹",351],["US","🇺🇸",1],["AR","🇦🇷",54],["PY","🇵🇾",595],["UY","🇺🇾",598],["CL","🇨🇱",56],["CO","🇨🇴",57],["PE","🇵🇪",51],["BO","🇧🇴",591],["VE","🇻🇪",58],["AO","🇦🇴",244],["MZ","🇲🇿",258],["ES","🇪🇸",34],["IT","🇮🇹",39],["FR","🇫🇷",33],["DE","🇩🇪",49],["GB","🇬🇧",44],["JP","🇯🇵",81]];
+    var ddi = document.createElement("select");
+    ddi.className = "ddi"; ddi.setAttribute("aria-label", "Código do país");
+    ddi.innerHTML = PAISES.map(function(p){ return '<option value="' + p[2] + '" title="' + p[0] + '">' + p[1] + " +" + p[2] + "</option>"; }).join("");
+    var caixaTel = document.createElement("div");
+    caixaTel.className = "tel";
+    zap.parentNode.insertBefore(caixaTel, zap);
+    caixaTel.appendChild(ddi); caixaTel.appendChild(zap);
+    zap.removeAttribute("maxlength");
+    zap.autocomplete = "tel-national";
+    var ehBR = function(){ return ddi.value === "55"; };
+    var mascara = function(){
+      var d = zap.value.replace(/\D/g, "");
+      if (ehBR()) {
+        d = d.replace(/^0+/, "").slice(0, 11);
+        zap.value = d.length > 7 ? "(" + d.slice(0,2) + ") " + d.slice(2,7) + "-" + d.slice(7)
+          : d.length > 2 ? "(" + d.slice(0,2) + ") " + d.slice(2) : d.length ? "(" + d : "";
+        var ok = /^\d{2}9\d{8}$/.test(d);
+        zap.setCustomValidity(d && !ok ? "Informe o celular com DDD: (21) 99999-9999" : "");
+      } else {
+        d = d.slice(0, 15 - ddi.value.length);
+        zap.value = d;
+        zap.setCustomValidity(d && d.length < 6 ? "Número muito curto." : "");
+      }
+    };
+    var ajustaPais = function(){ zap.placeholder = ehBR() ? "(21) 99999-9999" : "Número com código de área"; zap.inputMode = "tel"; mascara(); };
+    zap.addEventListener("input", mascara);
+    ddi.addEventListener("change", ajustaPais);
+    ajustaPais();
+    // No envio vai com o código do país (+55 ...), que o Capta entende
+    f.addEventListener("submit", function(){
+      var d = zap.value.replace(/\D/g, "");
+      if (d) zap.value = "+" + ddi.value + d;
+    });
+    window.addEventListener("pageshow", function(){ if (zap.value.charAt(0) === "+") { zap.value = zap.value.slice(1 + ddi.value.length); mascara(); } });
+  }
+
+  // ---------- Formulário mais curto ----------
+  var rotIndicado = f && f.querySelector('input[name="indicadoPor"]') && f.querySelector('input[name="indicadoPor"]').closest("label");
+  function mostrarIndicado(){ if (rotIndicado) { rotIndicado.hidden = false; if (linkInd) linkInd.remove(); } }
+  var linkInd = null;
+  if (rotIndicado) {
+    rotIndicado.hidden = true;
+    linkInd = document.createElement("button");
+    linkInd.type = "button"; linkInd.className = "link-indicado"; linkInd.textContent = "Foi indicado por um amigo?";
+    linkInd.addEventListener("click", function(){ mostrarIndicado(); rotIndicado.querySelector("input").focus(); });
+    rotIndicado.insertAdjacentElement("beforebegin", linkInd);
+  }
+  if (f) {
+    var enviar = f.querySelector('button[type="submit"]');
+    // Botão depois das duas caixas de autorização; o aviso de privacidade fica embaixo dele
+    var ultimaCaixa = f.querySelector('input[name="aceiteMarketing"]') || f.querySelector('input[name="aceiteContato"]');
+    if (enviar && ultimaCaixa) ultimaCaixa.closest("label").insertAdjacentElement("afterend", enviar);
+  }
+
+  // ---------- Outros filhos: uma linha por filho, cada uma com a série ----------
+  // As linhas não têm "name": no envio, viram um texto no campo de observações do lead.
+  var SERIES = [
+    ["Educação Infantil", ["Maternal", "Educação Infantil (4 anos)", "Educação Infantil (5 anos)", "Educação Infantil (6 anos)"], "a"],
+    ["Fundamental I", ["1º ano", "2º ano", "3º ano", "4º ano", "5º ano"], "a"],
+    ["Fundamental II", ["6º ano", "7º ano", "8º ano", "9º ano"], "b"]
+  ];
+  var opcoesSerie = '<option value="">Selecione a série</option>' + SERIES.map(function(g){
+    return '<optgroup label="' + g[0] + '">' + g[1].map(function(s){ return '<option data-faixa="' + g[2] + '">' + s + '</option>'; }).join("") + '</optgroup>';
+  }).join("");
+  var obs = f && f.querySelector('textarea[name="mensagem"]');
+  var rotSeg = seg && seg.closest("label") && seg.closest("label").querySelector("span");
+  var lista = null;
+  if (obs && seg) {
+    obs.closest("label").hidden = true;
+    var bloco = document.createElement("div");
+    bloco.className = "irmaos";
+    bloco.innerHTML = '<div class="irmaos-lista"></div><button type="button" class="add-irmao">+ Tenho outro filho para matricular</button>';
+    seg.closest("label").insertAdjacentElement("afterend", bloco);
+    lista = bloco.querySelector(".irmaos-lista");
+    bloco.querySelector(".add-irmao").addEventListener("click", function(){
+      var linha = document.createElement("div");
+      linha.className = "irmao";
+      linha.innerHTML = '<label><span class="n"></span><select required>' + opcoesSerie + '</select></label>' +
+        '<button type="button" class="tira-irmao" aria-label="Remover este filho">×</button>';
+      lista.appendChild(linha);
+      linha.querySelector("select").addEventListener("change", atualizarPreco);
+      linha.querySelector(".tira-irmao").addEventListener("click", function(){ linha.remove(); numerar(); atualizarPreco(); });
+      numerar(); atualizarPreco();
+      linha.querySelector("select").focus();
+    });
+    f.addEventListener("submit", function(){
+      var itens = [].slice.call(lista.querySelectorAll(".irmao")).map(function(l, i){ return (i + 2) + "º filho: " + l.querySelector("select").value; });
+      obs.value = itens.length ? "Outros filhos para matricular: " + itens.join("; ") : "";
+    });
+  }
+  function numerar(){
+    var linhas = lista ? lista.querySelectorAll(".irmao") : [];
+    [].forEach.call(linhas, function(l, i){ l.querySelector(".n").textContent = "Série do " + (i + 2) + "º filho"; });
+    if (rotSeg) rotSeg.textContent = linhas.length ? "Segmento do 1º filho" : "Segmento de interesse";
+  }
+
+  // Preço: mostra a faixa de cada filho escolhido (sem repetir)
+  function mostrarFaixa(faixa){
+    precoForm.innerHTML = faixa ? CONFIG.faixas[faixa] : "";
+    precoForm.classList.toggle("on", !!faixa);
+  }
+  function atualizarPreco(){
+    var faixas = {};
+    if (seg && seg.value) faixas[seg.value === "FUNDAMENTAL_2" ? "b" : "a"] = 1;
+    if (lista) [].forEach.call(lista.querySelectorAll("select"), function(s){ var o = s.options[s.selectedIndex]; if (o && o.dataset.faixa) faixas[o.dataset.faixa] = 1; });
+    var ks = ["a", "b"].filter(function(k){ return faixas[k]; });
+    precoForm.innerHTML = ks.map(function(k){ return CONFIG.faixas[k]; }).join("<br>");
+    precoForm.classList.toggle("on", ks.length > 0);
+  }
+
+  // Botões que levam ao formulário: rola, foca e (nos cards de preço) já escolhe o segmento
+  document.querySelectorAll('a[href="#garantir"]').forEach(function(a){
+    a.addEventListener("click", function(ev){
+      ev.preventDefault();
+      if (seg && a.dataset.seg) {
+        seg.value = a.dataset.seg;
+        atualizarPreco();
+        seg.classList.remove("marcado"); void seg.offsetWidth; seg.classList.add("marcado");
+      }
+      formCard.scrollIntoView({ behavior: reduz ? "auto" : "smooth", block: "center" });
+      if (a.dataset.foco === "indicadoPor") mostrarIndicado();
+      var alvo = f && ((a.dataset.foco && f.querySelector('[name="' + a.dataset.foco + '"]')) || f.querySelector('[name="nome"]'));
+      setTimeout(function(){ if (alvo) alvo.focus({ preventScroll: true }); }, 550);
+      rastrear("ViewContent", { cta: a.dataset.cta });
+    });
+  });
+  var btnVisita = document.querySelector('[data-cta="visita"]');
+  if (btnVisita) btnVisita.addEventListener("click", function(){ rastrear("Contact", { cta: "visita" }); });
+  if (f) f.addEventListener("submit", function(){ rastrear("Lead", { content_name: seg ? seg.value : "" }); });
+
+  // ---------- Pixel da Meta (só carrega se tiver ID) ----------
+  function rastrear(evento, dados){ try { if (window.fbq) fbq("track", evento, dados || {}); } catch (e) {} }
+  if (CONFIG.pixelMeta) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq("init", CONFIG.pixelMeta); fbq("track", "PageView");
+  }
+})();
+</script>
+<script>
+(function(){
+  var f = document.getElementById("formSite");
+  var NOMES = { INFANTIL: "Educação Infantil", FUNDAMENTAL_1: "Fundamental I", FUNDAMENTAL_2: "Fundamental II" };
+  var q = new URLSearchParams(location.search);
+  var origem = q.get("utm_source") || q.get("origem") || (/Instagram/i.test(navigator.userAgent) ? "instagram" : "");
+  f.addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var encerrada = document.documentElement.classList.contains("encerrada");
+    var outros = f.mensagem.value.replace(/^Outros filhos para matricular:\s*/, "");
+    var linhas = [
+      "Olá! Sou " + f.nome.value.trim() + " e " + (encerrada ? "quero informações sobre a matrícula 2027." : "quero garantir a matrícula 2027 no preço da promoção."),
+      (outros ? "1º filho: " : "Segmento: ") + (NOMES[f.segmento.value] || f.segmento.value),
+      outros ? outros.replace(/;\s*/g, "\n") : "",
+      f.indicadoPor.value.trim() ? "Indicado por: " + f.indicadoPor.value.trim() : "",
+      f.aceiteMarketing.checked ? "Aceito receber novidades do colégio." : "",
+      "(Vim pela página da campanha" + (origem ? " · " + origem : "") + ")"
+    ].filter(Boolean);
+    try { if (window.fbq) fbq("track", "Lead"); } catch (e) {}
+    location.href = "https://wa.me/5521995702684?text=" + encodeURIComponent(linhas.join("\n"));
+  });
+})();
+</script>
+</body>
+</html>
