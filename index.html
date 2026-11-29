@@ -85,6 +85,8 @@ section.bloco{padding:68px 0}
 .contador b{display:block;font-size:28px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
 .contador span{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;opacity:.85}
 .hero-fotos{display:none}
+.hero-grid>*{min-width:0}
+.card-form .sub{overflow-wrap:anywhere}
 
 /* Card do formulário */
 .card-form{background:#fff;color:var(--ink);border-radius:22px;padding:18px 18px 16px;box-shadow:0 30px 70px -28px rgba(0,0,0,.65);position:relative;z-index:2}
@@ -312,7 +314,7 @@ html,body{overflow-x:clip}
   .logo svg,.logo .logo-img{width:34px;height:34px}
   .selo{margin-top:14px;font-size:11px;padding:6px 10px}
   .hero h1{font-size:8.6vw;margin-top:10px}
-  .card-form .sub{font-size:12px;white-space:nowrap}
+  .card-form .sub{font-size:12px}
   .faixa{font-size:12px;padding-inline:10px;white-space:nowrap}
   .barra .btn{white-space:nowrap;padding-inline:14px;font-size:12.5px}
   .chips{margin:12px 0 14px;gap:6px}
@@ -397,7 +399,7 @@ html,body{overflow-x:clip}
 
     <div class="card-form rv right" style="--d:2" id="garantir" tabindex="-1">
       <h2>Garanta sua <span class="r">vaga</span></h2>
-      <p class="sub">Leva 30 segundos. Abrimos o WhatsApp da secretaria.</p>
+      <p class="sub">Leva 30 segundos. Abrimos o WhatsApp.</p>
       <div class="preco-form so-ativa" id="precoForm" aria-live="polite"></div>
       <form class="form" method="get" action="#" id="formSite">
 <label><span>Nome do responsável</span><input name="nome" autocomplete="name" maxlength="120" required></label>
