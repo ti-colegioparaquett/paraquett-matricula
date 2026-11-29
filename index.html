@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Matrícula 2027 a partir de R$ 899 · Colégio Paraquett</title>
-<meta name="description" content="Promoção de matrícula 2027 do Colégio Paraquett, em São Gonçalo: a partir de R$ 899 com livros, em até 10x sem juros. Só até 30/11.">
+<title>Matrícula 2027 · Maternal ao 5º R$ 899 · 6º ao 9º R$ 999 · Colégio Paraquett</title>
+<meta name="description" content="Promoção de matrícula 2027 do Colégio Paraquett, em São Gonçalo: Maternal ao 5º ano R$ 899 (livros e kit de material) e 6º ao 9º ano R$ 999 (todos os livros), em até 10x sem juros. Só até 30/11.">
 <meta name="theme-color" content="#c8102e">
-<meta property="og:title" content="Matrícula 2027 a partir de R$ 899 · Colégio Paraquett">
+<meta property="og:title" content="Matrícula 2027 · Maternal ao 5º R$ 899 · 6º ao 9º R$ 999">
 <meta property="og:description" content="Livros inclusos, 10x sem juros e mensalidade só em fevereiro. Promoção válida até 30/11.">
 <meta property="og:image" content="https://matricula.colegioparaquett.com/img/m27-aluno-1.jpg">
 <meta property="og:type" content="website">
@@ -29,7 +29,7 @@ a{color:inherit}
 .wrap{max-width:1140px;margin:0 auto;padding-inline:20px}
 h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.01em}
 /* Fonte de destaque (títulos, preços e números grandes); o resto segue em Montserrat */
-h2,.tit,.hero h1 .preco,.valor b,.valor small,.indique .pct,.selo-anos b,.contador b,blockquote,.oferta .faixa-idade,.barra .resumo b{font-family:var(--fd);font-weight:800;letter-spacing:0}
+h2,.tit,.hero h1 .precos,.valor b,.valor small,.indique .pct,.selo-anos b,.contador b,blockquote,.oferta .faixa-idade,.barra .resumo b{font-family:var(--fd);font-weight:800;letter-spacing:0}
 h2,.tit{line-height:.92}
 .kicker{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
 .tit{font-size:clamp(26px,6.4vw,42px);font-weight:900;text-transform:uppercase}
@@ -72,10 +72,11 @@ section.bloco{padding:68px 0}
 .logo svg,.logo .logo-img{width:42px;height:42px;flex:none}
 .selo{display:inline-flex;align-items:center;gap:8px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.08em;padding:7px 12px;border-radius:999px;margin-top:24px}
 .hero h1{font-size:clamp(34px,10vw,70px);font-weight:900;text-transform:uppercase;margin-top:22px;line-height:.95}
-.hero h1 .preco{display:flex;align-items:baseline;gap:.12em;color:var(--yellow);margin-top:.08em;line-height:1;white-space:nowrap}
-.hero h1 .preco .apd{color:#fff;font-size:.42em;letter-spacing:.01em;margin-right:.2em}
-.hero h1 .preco .rs{font-size:.44em}
-.hero h1 .preco .num{font-size:.72em;letter-spacing:0}
+.hero h1 .precos{display:grid;grid-template-columns:auto auto;justify-content:start;align-items:baseline;column-gap:.35em;row-gap:.08em;margin-top:.14em;font-size:.72em;line-height:1;white-space:nowrap}
+.hero h1 .precos .apd{color:#fff;font-size:.58em;letter-spacing:.01em}
+.hero h1 .precos .val{color:var(--yellow)}
+.hero h1 .precos .rs{font-size:.6em;margin-right:.14em}
+.hero h1 .precos .num{font-size:1em}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px;padding:0;list-style:none}
 .chips li{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700}
 .chips svg{width:16px;height:16px;color:var(--yellow)}
@@ -375,7 +376,7 @@ html,body{overflow-x:clip}
         <img class="logo-img" src="img/m27-smiley.png" alt="" width="42" height="42">
         <span>Colégio<br>Paraquett</span>
       </a>
-      <h1 class="rv up" style="--d:1">Matrícula 2027 <span class="preco"><span class="apd">a partir de</span><span class="rs">R$</span><span class="num">899</span></span></h1>
+      <h1 class="rv up" style="--d:1">Matrícula 2027 <span class="precos"><span class="apd">Maternal ao 5º</span><span class="val"><span class="rs">R$</span><span class="num">899</span></span><span class="apd">6º ao 9º</span><span class="val"><span class="rs">R$</span><span class="num">999</span></span></span></h1>
       <ul class="chips rv up" style="--d:2">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>Até 10x sem juros</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>Livros inclusos</li>
@@ -419,8 +420,8 @@ html,body{overflow-x:clip}
 <!-- ================= FAIXA ROLANDO ================= -->
 <div class="ticker" aria-hidden="true">
   <div class="ticker-trilho">
-    <span>Matrícula a partir de R$ 899</span><span>Até 10x sem juros</span><span>Livros inclusos</span><span>Mensalidade só em fevereiro</span><span>Indique e ganhe 5%</span><span>Só até 30/11</span>
-    <span>Matrícula a partir de R$ 899</span><span>Até 10x sem juros</span><span>Livros inclusos</span><span>Mensalidade só em fevereiro</span><span>Indique e ganhe 5%</span><span>Só até 30/11</span>
+    <span>Maternal ao 5º por R$ 899</span><span>6º ao 9º por R$ 999</span><span>Até 10x sem juros</span><span>Livros inclusos</span><span>Mensalidade só em fevereiro</span><span>Indique e ganhe 5%</span><span>Só até 30/11</span>
+    <span>Maternal ao 5º por R$ 899</span><span>6º ao 9º por R$ 999</span><span>Até 10x sem juros</span><span>Livros inclusos</span><span>Mensalidade só em fevereiro</span><span>Indique e ganhe 5%</span><span>Só até 30/11</span>
   </div>
 </div>
 
@@ -436,24 +437,24 @@ html,body{overflow-x:clip}
       <div class="ofertas">
         <div class="oferta destaque rv up" style="--d:1">
           <span class="tag">Maternal ao 5º ano</span>
-          <div><h3>Matrícula + livros + material</h3><div class="faixa-idade">Educação Infantil e Fundamental I</div></div>
+          <div><h3>Matrícula + livros + kit de material</h3><div class="faixa-idade">Educação Infantil e Fundamental I</div></div>
           <div class="valor"><small>R$</small><b>899</b></div>
           <div class="parc">em até 10x sem juros</div>
           <ul class="inclui">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Matrícula 2027</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Livros inclusos</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Todo o material escolar</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Kit de material escolar</li>
           </ul>
           <div class="escolha"><span>Quero essa condição para:</span><div class="escolha-btns"><a class="btn btn-y" href="#garantir" data-cta="oferta-infantil" data-faixa="a" data-seg="INFANTIL">Educação Infantil</a><a class="btn btn-y" href="#garantir" data-cta="oferta-f1" data-faixa="a" data-seg="FUNDAMENTAL_1">Fundamental I</a></div></div>
         </div>
         <div class="oferta rv up" style="--d:2">
           <span class="tag">6º ao 9º ano</span>
-          <div><h3>Matrícula + kit de livros</h3><div class="faixa-idade">Fundamental II</div></div>
+          <div><h3>Matrícula + todos os livros</h3><div class="faixa-idade">Fundamental II</div></div>
           <div class="valor"><small>R$</small><b>999</b></div>
           <div class="parc">em até 10x sem juros</div>
           <ul class="inclui">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Matrícula 2027</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Kit de livros incluso</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Todos os livros inclusos</li>
           </ul>
           <p class="comparo">Em outros lugares, só o kit de livros custa <s>R$ 1.100 a R$ 1.200</s>.</p>
           <a class="btn btn-red" href="#garantir" data-cta="oferta-b" data-faixa="b" data-seg="FUNDAMENTAL_2">Quero essa condição</a>
@@ -464,7 +465,7 @@ html,body{overflow-x:clip}
         <div class="ben rv up" style="--d:1"><div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect pathLength="1" x="3" y="5" width="18" height="16" rx="2"/><path pathLength="1" d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Mensalidade só em fevereiro</h3><p>Não cobramos mensalidade em janeiro.</p></div>
         <div class="ben rv up" style="--d:2"><div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect pathLength="1" x="2.5" y="5.5" width="19" height="13" rx="2"/><path pathLength="1" d="M2.5 10h19M6.5 15h4"/></svg></div><h3>Até 10x sem juros</h3><p>A matrícula promocional parcelada sem juros.</p></div>
         <div class="ben rv up" style="--d:3"><div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg></div><h3>Livros inclusos</h3><p>Sem gastar à parte com o kit de livros.</p></div>
-        <div class="ben rv up" style="--d:4"><div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="m15 5 4 4L8 20H4v-4z"/><path pathLength="1" d="m13 7 4 4"/></svg></div><h3>Material escolar incluso</h3><p>Do Maternal ao 5º ano, todo o material já vem na matrícula.</p></div>
+        <div class="ben rv up" style="--d:4"><div class="ic"><svg class="ic-draw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="m15 5 4 4L8 20H4v-4z"/><path pathLength="1" d="m13 7 4 4"/></svg></div><h3>Kit de material incluso</h3><p>Do Maternal ao 5º ano, o kit de material já vem na matrícula.</p></div>
       </div>
 
       <div class="indique rv up">
@@ -570,7 +571,7 @@ html,body{overflow-x:clip}
         <div class="faq-foto rv zoom" style="margin-top:24px;--d:2"><img src="img/m27-aqui-seu-lugar.jpg" alt="" width="1080" height="1250" loading="lazy" decoding="async"><span>Aqui é o<br>seu lugar</span></div>
       </div>
       <div class="faq">
-        <details class="rv up" open><summary>Quanto custa a matrícula na promoção?</summary><p>Do Maternal ao 5º ano, R$ 899, com livros e todo o material escolar. Do 6º ao 9º ano, R$ 999, com o kit de livros. Nos dois casos, em até 10x sem juros.</p></details>
+        <details class="rv up" open><summary>Quanto custa a matrícula na promoção?</summary><p>Do Maternal ao 5º ano, R$ 899, com os livros e o kit de material escolar. Do 6º ao 9º ano, R$ 999, com todos os livros. Nos dois casos, em até 10x sem juros.</p></details>
         <details class="rv up" style="--d:1"><summary>Até quando vale a promoção?</summary><p>Até segunda-feira, 30 de novembro. Faça a pré-inscrição e a secretaria confirma tudo pelo WhatsApp.</p></details>
         <details class="rv up" style="--d:2"><summary>Quando começa a mensalidade?</summary><p>A primeira mensalidade é só em fevereiro. Não cobramos mensalidade em janeiro. Os valores das mensalidades de cada série a secretaria envia pelo WhatsApp.</p></details>
         <details class="rv up" style="--d:3"><summary>Como funciona o Indique e Ganhe?</summary><p>Se você indicar um amigo e ele se matricular, você ganha 5% de desconto na mensalidade. Vale para alunos novos e para quem ainda não renovou a matrícula, até 30/11. A secretaria explica os detalhes.</p></details>
@@ -590,7 +591,7 @@ html,body{overflow-x:clip}
     </div>
     <p>Desde 1996 educando e inspirando crianças e adolescentes em São Gonçalo, do Maternal ao 9º ano. Educação para transformar vidas.</p>
     <div class="mapa">
-      <iframe title="Mapa: Colégio Paraquett, Travessa Peixoto, 235, São Gonçalo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Travessa%20Peixoto%2C%20235%2C%20S%C3%A3o%20Gon%C3%A7alo%2C%20RJ%2C%2024410-076&output=embed"></iframe>
+      <iframe title="Mapa: Colégio Paraquett, Travessa Peixoto, 235, São Gonçalo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Col%C3%A9gio%20Paraquett%2C%20Tv.%20Peixoto%2C%20235%20-%20Santa%20Catarina%2C%20S%C3%A3o%20Gon%C3%A7alo&ll=-22.8409718,-43.0633952&z=18&output=embed"></iframe>
     </div>
     <div class="contatos">
       <div><b>Onde estamos</b>Travessa Peixoto, 235<br>São Gonçalo, RJ</div>
@@ -604,7 +605,7 @@ html,body{overflow-x:clip}
 
 <div class="barra" id="barra">
   <div class="linha">
-    <div class="resumo so-ativa">A partir de<b>R$ 899</b></div>
+    <div class="resumo so-ativa">Matrícula<b>R$ 899 · 999</b></div>
     <a class="btn btn-wa" href="#garantir" data-cta="barra">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
       <span class="so-ativa">Garantir minha vaga</span><span class="so-encerrada">Falar no WhatsApp</span>
@@ -617,8 +618,8 @@ html,body{overflow-x:clip}
 var CONFIG = {
   fim: "2026-11-30T23:59:59-03:00",          // fim da promoção (horário de Brasília)
   faixas: {                                  // texto que aparece no formulário ao escolher a série
-    a: "Maternal ao 5º ano: matrícula por <b>R$ 899</b> com livros e material, em até 10x sem juros.",
-    b: "6º ao 9º ano: matrícula por <b>R$ 999</b> com kit de livros, em até 10x sem juros."
+    a: "Maternal ao 5º ano: matrícula por <b>R$ 899</b> com livros e kit de material, em até 10x sem juros.",
+    b: "6º ao 9º ano: matrícula por <b>R$ 999</b> com todos os livros, em até 10x sem juros."
   },
   pixelMeta: ""                              // ID do Pixel da Meta (opcional, para anúncios)
 };
