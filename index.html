@@ -368,6 +368,11 @@ html,body{overflow-x:clip}
 }
 </style>
 <script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 
@@ -877,9 +882,21 @@ var CONFIG = {
       "(Vim pela página da campanha" + (origem ? " · " + origem : "") + ")"
     ].filter(Boolean);
     try { if (window.fbq) fbq("track", "Lead"); } catch (e) {}
-    location.href = "https://wa.me/5521995702684?text=" + encodeURIComponent(linhas.join("\n"));
+    var destino = "https://wa.me/5521995702684?text=" + encodeURIComponent(linhas.join("\n"));
+    // Conta o envio na Cloudflare como uma "página" virtual, sem dados pessoais.
+    try { history.pushState(null, "", "/formulario-enviado"); } catch (e) {}
+    setTimeout(function(){ location.href = destino; }, 350);
+  });
+  // Botão "agendar visita" (abre o WhatsApp direto): também conta como página virtual.
+  var visita = document.querySelector('[data-cta="visita"]');
+  if (visita) visita.addEventListener("click", function(){
+    // O link continua abrindo o WhatsApp em outra aba; aqui só registra o clique e volta o endereço.
+    var atual = location.pathname + location.search + location.hash;
+    try { history.pushState(null, "", "/clique-visita"); } catch (e) {}
+    setTimeout(function(){ try { history.replaceState(null, "", atual); } catch (e) {} }, 1500);
   });
 })();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00ac3d6e603f4fc88002c6ea869d756b", "spa": true}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
