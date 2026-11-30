@@ -417,11 +417,10 @@ html,body{overflow-x:clip}
       <div class="preco-form so-ativa" id="precoForm" aria-live="polite"></div>
       <form class="form" method="get" action="#" id="formSite">
 <label><span>Nome do responsável</span><input name="nome" autocomplete="name" maxlength="120" required></label>
-<label><span>WhatsApp</span><input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required></label>
 <label><span>Segmento de interesse</span><select name="segmento" required><option value="">Selecione</option><option value="INFANTIL">Educação Infantil</option><option value="FUNDAMENTAL_1">Fundamental I</option><option value="FUNDAMENTAL_2">Fundamental II</option></select></label>
 <label><span>Mensagem <span class="op">(opcional)</span></span><textarea name="mensagem" rows="3" maxlength="1500"></textarea></label>
 <label><span>Quem indicou <span class="op">(opcional)</span></span><input name="indicadoPor" maxlength="120"></label>
-<label class="check"><input type="checkbox" name="aceiteContato" value="1" required><span>Autorizo o contato pelo WhatsApp informado para responder a esta solicitação.</span></label>
+<label class="check"><input type="checkbox" name="aceiteContato" value="1" required><span>Autorizo o contato pelo WhatsApp de onde esta mensagem for enviada, para responder a esta solicitação.</span></label>
 <label class="check"><input type="checkbox" name="aceiteMarketing" value="1"><span>Aceito receber novidades, eventos e campanhas do Colégio Paraquett (você pode sair quando quiser).</span></label>
 <p class="priv">Usaremos seus dados apenas para responder a esta solicitação sobre matrícula no Colégio Paraquett. Você pode pedir a exclusão a qualquer momento. <a href="privacidade.html">Política de privacidade</a>.</p>
 <button type="submit">Garantir minha vaga</button>
@@ -551,7 +550,7 @@ html,body{overflow-x:clip}
           <li class="rv left" style="--d:3">Inclusão</li>
           <li class="rv left" style="--d:4">Criatividade</li>
         </ul>
-        <a class="btn btn-y rv up visita" style="--d:5" href="https://wa.me/5521995702684?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20da%20campanha%20de%20matr%C3%ADcula%202027%20e%20gostaria%20de%20agendar%20uma%20visita%20ao%20Col%C3%A9gio%20Paraquett." target="_blank" rel="noopener" data-cta="visita"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>Agendar uma visita</a>
+        <a class="btn btn-y rv up visita" style="--d:5" href="https://wa.me/5521995702684?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20da%20campanha%20de%20matr%C3%ADcula%202027%20e%20gostaria%20de%20agendar%20uma%20visita%20ao%20Col%C3%A9gio%20Paraquett.%0AS%C3%A9rie%20de%20interesse%3A%20%0AMelhor%20dia%2Fturno%3A%20" target="_blank" rel="noopener" data-cta="visita"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>Agendar uma visita</a>
       </div>
       <div class="mosaico">
         <img class="alta rv zoom" src="img/m27-amigos-patio.jpg" alt="Alunos do Colégio Paraquett sorrindo juntos no pátio" width="825" height="1100" loading="lazy" decoding="async">
@@ -869,13 +868,44 @@ var CONFIG = {
   var NOMES = { INFANTIL: "Educação Infantil", FUNDAMENTAL_1: "Fundamental I", FUNDAMENTAL_2: "Fundamental II" };
   var q = new URLSearchParams(location.search);
   var origem = q.get("utm_source") || q.get("origem") || (/Instagram/i.test(navigator.userAgent) ? "instagram" : "");
+  if (q.get("utm_medium")) origem += (origem ? "/" : "") + q.get("utm_medium");
+
+  // Série do 1º filho: o segmento fica escondido (o preço e os cartões dependem dele) e é preenchido pela série.
+  var seg = f.segmento;
+  var GRUPOS = [["INFANTIL", "Educação Infantil", ["Maternal", "Educação Infantil (4 anos)", "Educação Infantil (5 anos)", "Educação Infantil (6 anos)"]],
+                ["FUNDAMENTAL_1", "Fundamental I", ["1º ano", "2º ano", "3º ano", "4º ano", "5º ano"]],
+                ["FUNDAMENTAL_2", "Fundamental II", ["6º ano", "7º ano", "8º ano", "9º ano"]]];
+  var rotSerie = document.createElement("label");
+  rotSerie.innerHTML = '<span>Série</span><select name="serie" required><option value="">Selecione a série</option>' +
+    GRUPOS.map(function(g){ return '<optgroup label="' + g[1] + '">' + g[2].map(function(x){ return '<option data-seg="' + g[0] + '">' + x + '</option>'; }).join("") + '</optgroup>'; }).join("") + '</select>';
+  var serie = rotSerie.querySelector("select");
+  seg.required = false;
+  seg.closest("label").hidden = true;
+  seg.closest("label").insertAdjacentElement("afterend", rotSerie);
+  serie.addEventListener("change", function(){
+    var o = serie.options[serie.selectedIndex];
+    seg.value = o && o.dataset.seg ? o.dataset.seg : "";
+    seg.dispatchEvent(new Event("change"));
+  });
+  // Cartões de preço escolhem o segmento: a série volta a "Selecione" e mostra só as daquele segmento.
+  seg.addEventListener("change", function(){
+    var o = serie.options[serie.selectedIndex];
+    if (o && o.dataset.seg !== seg.value) serie.value = "";
+    [].forEach.call(serie.querySelectorAll("optgroup"), function(g, i){ g.hidden = !!seg.value && GRUPOS[i][0] !== seg.value && !serie.value; });
+  });
+  document.querySelectorAll('a[href="#garantir"][data-seg]').forEach(function(a){
+    a.addEventListener("click", function(){ setTimeout(function(){ seg.dispatchEvent(new Event("change")); serie.focus(); }, 0); });
+  });
+  // Com outro filho, o rótulo vira "Série do 1º filho".
+  var lista = f.querySelector(".irmaos-lista");
+  if (lista) new MutationObserver(function(){ rotSerie.firstChild.textContent = lista.children.length ? "Série do 1º filho" : "Série"; }).observe(lista, { childList: true });
   f.addEventListener("submit", function(ev){
     ev.preventDefault();
     var encerrada = document.documentElement.classList.contains("encerrada");
     var outros = f.mensagem.value.replace(/^Outros filhos para matricular:\s*/, "");
     var linhas = [
       "Olá! Sou " + f.nome.value.trim() + " e " + (encerrada ? "quero informações sobre a matrícula 2027." : "quero garantir a matrícula 2027 no preço da promoção."),
-      (outros ? "1º filho: " : "Segmento: ") + (NOMES[f.segmento.value] || f.segmento.value),
+      (outros ? "1º filho: " : "Série: ") + (serie.value ? serie.value + " (" + (NOMES[seg.value] || seg.value) + ")" : (NOMES[seg.value] || seg.value)),
       outros ? outros.replace(/;\s*/g, "\n") : "",
       f.indicadoPor.value.trim() ? "Indicado por: " + f.indicadoPor.value.trim() : "",
       f.aceiteMarketing.checked ? "Aceito receber novidades do colégio." : "",
